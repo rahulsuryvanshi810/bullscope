@@ -1443,3 +1443,5 @@ date,year,quarter,month,month_name,weekday,is_trading_day
 2026-12-13,2026,Q4,12,Dec,Sunday,0
 2026-12-14,2026,Q4,12,Dec,Monday,1
 2026-12-15,2026,Q4,12,Dec,Tuesday,1
+2026-12-16,2026,Q4,12,Dec,Wednesday,1
+2026-12-17,2026,Q4,12,Dec,Thursday,1
